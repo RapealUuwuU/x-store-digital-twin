@@ -5,7 +5,9 @@
     upAxis = "Y"
 )
 
-def Scope "Store"
+def Scope "Store" (
+    kind = "group"
+)
 {
     def Cube "Floor"
     {

@@ -236,7 +236,7 @@ def ensure_empty_layer(name):
     if not path.exists():
         stage = new_stage(path, "Store")
         store_prim = UsdGeom.Scope.Define(stage, "/Store")
-    Usd.ModelAPI(store_prim.GetPrim()).SetKind(Kind.Tokens.group)
+        Usd.ModelAPI(store_prim.GetPrim()).SetKind(Kind.Tokens.group)
         stage.GetRootLayer().Save()
 
 
