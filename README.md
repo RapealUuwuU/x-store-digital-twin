@@ -18,6 +18,8 @@ python scripts/sync_inventory.py        # 同步 POS 庫存、產生警示圖層
 python scripts/validate_stage.py        # 合規驗證（Schema／空間／毛利）
 python scripts/audit_lineage.py         # 價格來源稽核
 python scripts/make_charts.py           # 圖表與營運儀表板
+python scripts/switch_season.py Holiday_Sale  # Demo：切換節慶陳列變體
+python scripts/demo_promo_proof.py      # Demo：非破壞性覆寫證明
 ```
 
 開啟場景：用 usdview 或 NVIDIA Omniverse 開 `SmartRetail_USD/main_store.usda`。

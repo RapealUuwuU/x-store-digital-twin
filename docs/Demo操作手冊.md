@@ -13,11 +13,12 @@
    點一個商品看屬性面板的 retail:sku／price／stock。
 2. **圖層堆疊**（2 分）：開 Layer Stack，指出 ops_alerts 最強、
    資產規範最弱，說明 LIVRPS 與部門分工。
-3. **Variant 切換**（2 分）：商品 Packaging 藍→金；
-   貨架 Season_Layout 平日→節慶（招牌變紅、布條出現），再切回來。
+3. **Variant 切換**（2 分）：終端機跑 `python scripts/switch_season.py Holiday_Sale`
+   後回 usdview 按 Ctrl+R：招牌變紅、布條出現；再跑 Normal_Day 切回來。
+   （usdview 的 Interpreter 若打不開，用這支腳本一樣能演）
 4. **非破壞性覆寫證明**（2 分）：看 BEV-004 價格 $31.20，
-   關閉 marketing_promo 圖層 → 恢復 $39、包裝變回藍色；再打開。
-   這是全場最重要的一幕，講慢一點。
+   終端機跑 `python scripts/demo_promo_proof.py`：關閉行銷圖層後
+   價格恢復 $39、包裝變回藍色。這是全場最重要的一幕，講慢一點。
 5. **POS 同步**（3 分）：終端機跑 `python scripts/sync_inventory.py`，
    回檢視器按 Ctrl+R 重載：BEV-002 消失（缺貨）、
    BEV-003／SNK-002 紅色警示、FRS-001 黃色即期警示。
