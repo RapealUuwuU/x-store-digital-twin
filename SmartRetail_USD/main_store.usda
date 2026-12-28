@@ -26,14 +26,14 @@ def "Environment"
 {
     def DistantLight "SunLight"
     {
-        float inputs:intensity = 1.5
+        float inputs:intensity = 0.9
         float3 xformOp:rotateXYZ = (-45, 30, 0)
         uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
     }
 
     def DomeLight "DomeLight"
     {
-        float inputs:intensity = 0.6
+        float inputs:intensity = 0.15
     }
 }
 

@@ -99,13 +99,14 @@ def build_product(filename, root_name, shape, comment):
 
     if shape == "cylinder":      # 飲料罐：原點對齊底部
         body = UsdGeom.Cylinder.Define(stage, f"/{root_name}/Body")
-        body.GetRadiusAttr().Set(0.09)
-        body.GetHeightAttr().Set(0.30)
-        body.AddTranslateOp().Set(Gf.Vec3d(0, 0.15, 0))
+        body.GetRadiusAttr().Set(0.11)
+        body.GetHeightAttr().Set(0.34)
+        body.GetAxisAttr().Set(UsdGeom.Tokens.y)  # 預設 Z 軸會讓罐子躺平
+        body.AddTranslateOp().Set(Gf.Vec3d(0, 0.17, 0))
     elif shape == "cube":        # 零食包
-        body = cube(stage, f"/{root_name}/Body", (0.20, 0.28, 0.08), (0, 0.14, 0), (0.1, 0.4, 0.9))
+        body = cube(stage, f"/{root_name}/Body", (0.24, 0.32, 0.10), (0, 0.16, 0), (0.1, 0.4, 0.9))
     else:                        # 生鮮盒
-        body = cube(stage, f"/{root_name}/Body", (0.22, 0.18, 0.16), (0, 0.09, 0), (0.1, 0.4, 0.9))
+        body = cube(stage, f"/{root_name}/Body", (0.26, 0.22, 0.18), (0, 0.11, 0), (0.1, 0.4, 0.9))
 
     add_retail_attrs(root.GetPrim())
 
@@ -164,13 +165,13 @@ def slot_path(p):
 def build_store_layout():
     stage = new_stage(LAYERS / "store_layout.usda", "Store")
     UsdGeom.Scope.Define(stage, "/Store")
-    cube(stage, "/Store/Floor", (7.0, 0.05, 5.0), (0, -0.025, 0), (0.80, 0.82, 0.85))
+    cube(stage, "/Store/Floor", (7.0, 0.05, 5.0), (0, -0.025, 0), (0.55, 0.58, 0.62))
     cube(stage, "/Store/BackWall", (7.0, 3.0, 0.1), (0, 1.5, -2.0), (0.92, 0.93, 0.95))
     for aisle, x in [("Aisle_01", -0.95), ("Aisle_02", 1.6)]:
         aisle_prim = UsdGeom.Xform.Define(stage, f"/Store/{aisle}")
         Usd.ModelAPI(aisle_prim.GetPrim()).SetKind(Kind.Tokens.group)
         cube(stage, f"/Store/{aisle}/AisleSign", (1.6, 0.3, 0.05), (x, 2.3, -0.8),
-             (0.05, 0.45, 0.65))
+             (0.05, 0.32, 0.52))
     for shelf, pos in SHELF_POS.items():
         aisle = "Aisle_02" if shelf == "Shelf_C" else "Aisle_01"
         prim = UsdGeom.Xform.Define(stage, f"/Store/{aisle}/{shelf}")
@@ -254,10 +255,10 @@ def build_main():
     materials = UsdGeom.Scope.Define(stage, "/Materials")
     materials.GetPrim().GetReferences().AddReference("./assets/materials.usda")
     sun = UsdLux.DistantLight.Define(stage, "/Environment/SunLight")
-    sun.GetIntensityAttr().Set(1.5)
+    sun.GetIntensityAttr().Set(0.9)
     sun.AddRotateXYZOp().Set(Gf.Vec3f(-45, 30, 0))
     dome = UsdLux.DomeLight.Define(stage, "/Environment/DomeLight")
-    dome.GetIntensityAttr().Set(0.6)
+    dome.GetIntensityAttr().Set(0.15)
     stage.GetRootLayer().Save()
 
 

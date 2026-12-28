@@ -9,7 +9,7 @@ def Scope "Store"
 {
     def Cube "Floor"
     {
-        color3f[] primvars:displayColor = [(0.8, 0.82, 0.85)]
+        color3f[] primvars:displayColor = [(0.55, 0.58, 0.62)]
         double size = 1
         float3 xformOp:scale = (7, 0.05, 5)
         double3 xformOp:translate = (0, -0.025, 0)
@@ -31,7 +31,7 @@ def Scope "Store"
     {
         def Cube "AisleSign"
         {
-            color3f[] primvars:displayColor = [(0.05, 0.45, 0.65)]
+            color3f[] primvars:displayColor = [(0.05, 0.32, 0.52)]
             double size = 1
             float3 xformOp:scale = (1.6, 0.3, 0.05)
             double3 xformOp:translate = (-0.95, 2.3, -0.8)
@@ -61,7 +61,7 @@ def Scope "Store"
     {
         def Cube "AisleSign"
         {
-            color3f[] primvars:displayColor = [(0.05, 0.45, 0.65)]
+            color3f[] primvars:displayColor = [(0.05, 0.32, 0.52)]
             double size = 1
             float3 xformOp:scale = (1.6, 0.3, 0.05)
             double3 xformOp:translate = (1.6, 2.3, -0.8)
