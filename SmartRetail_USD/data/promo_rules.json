@@ -1,0 +1,17 @@
+{
+  "campaign": "周年慶檔期",
+  "rules": [
+    {
+      "sku": "BEV-004",
+      "discount_rate": 0.8,
+      "packaging": "Promo_Gold",
+      "note": "金裝果汁 8 折，同步切換促銷包裝"
+    },
+    {
+      "sku": "SNK-001",
+      "discount_rate": 0.8,
+      "packaging": "Promo_Gold",
+      "note": "洋芋片 8 折，同步切換促銷包裝"
+    }
+  ]
+}

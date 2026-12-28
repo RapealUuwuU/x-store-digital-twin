@@ -1,0 +1,375 @@
+#usda 1.0
+(
+    defaultPrim = "Store"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Scope "Store"
+{
+    def "Aisle_01"
+    {
+        def "Shelf_A"
+        {
+            def Xform "Slot_BEV001" (
+                customData = {
+                    string product_name = "可樂"
+                }
+                prepend references = @../assets/product_drink.usda@
+                variants = {
+                    string Packaging = "Original_Blue"
+                }
+            )
+            {
+                custom float retail:cost = 22
+                custom string retail:expiry_date = "2027-06-30"
+                custom float retail:price = 35
+                custom int retail:safety_stock = 6
+                custom string retail:sku = "BEV-001"
+                custom int retail:stock = 18
+                custom string retail:supplier_id = "SUP-A"
+                custom float retail:tax_rate = 0.05
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.4, 0.12, 0.05)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Xform "Slot_BEV002" (
+                customData = {
+                    string product_name = "氣泡水"
+                }
+                prepend references = @../assets/product_drink.usda@
+                variants = {
+                    string Packaging = "Original_Blue"
+                }
+            )
+            {
+                custom float retail:cost = 28
+                custom string retail:expiry_date = "2027-05-31"
+                custom float retail:price = 45
+                custom int retail:safety_stock = 6
+                custom string retail:sku = "BEV-002"
+                custom int retail:stock = 12
+                custom string retail:supplier_id = "SUP-A"
+                custom float retail:tax_rate = 0.05
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0.12, 0.05)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Xform "Slot_BEV003" (
+                customData = {
+                    string product_name = "冷泡茶"
+                }
+                prepend references = @../assets/product_drink.usda@
+                variants = {
+                    string Packaging = "Original_Blue"
+                }
+            )
+            {
+                custom float retail:cost = 19
+                custom string retail:expiry_date = "2027-03-31"
+                custom float retail:price = 32
+                custom int retail:safety_stock = 6
+                custom string retail:sku = "BEV-003"
+                custom int retail:stock = 9
+                custom string retail:supplier_id = "SUP-B"
+                custom float retail:tax_rate = 0.05
+                float3 xformOp:scale = (0.95, 0.95, 0.95)
+                double3 xformOp:translate = (0.4, 0.12, 0.05)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Xform "Slot_BEV004" (
+                customData = {
+                    string product_name = "周年慶金裝果汁"
+                }
+                prepend references = @../assets/product_drink.usda@
+                variants = {
+                    string Packaging = "Original_Blue"
+                }
+            )
+            {
+                custom float retail:cost = 24
+                custom string retail:expiry_date = "2027-04-30"
+                custom float retail:price = 39
+                custom int retail:safety_stock = 6
+                custom string retail:sku = "BEV-004"
+                custom int retail:stock = 15
+                custom string retail:supplier_id = "SUP-B"
+                custom float retail:tax_rate = 0.05
+                float3 xformOp:scale = (1.05, 1.05, 1.05)
+                double3 xformOp:translate = (-0.2, 0.52, 0.05)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+
+        def "Shelf_B"
+        {
+            def Xform "Slot_SNK001" (
+                customData = {
+                    string product_name = "洋芋片"
+                }
+                prepend references = @../assets/product_snack.usda@
+                variants = {
+                    string Packaging = "Original_Blue"
+                }
+            )
+            {
+                custom float retail:cost = 15
+                custom string retail:expiry_date = "2027-02-28"
+                custom float retail:price = 25
+                custom int retail:safety_stock = 8
+                custom string retail:sku = "SNK-001"
+                custom int retail:stock = 20
+                custom string retail:supplier_id = "SUP-C"
+                custom float retail:tax_rate = 0.05
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.4, 0.12, 0.05)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Xform "Slot_SNK002" (
+                customData = {
+                    string product_name = "巧克力棒"
+                }
+                prepend references = @../assets/product_snack.usda@
+                variants = {
+                    string Packaging = "Original_Blue"
+                }
+            )
+            {
+                custom float retail:cost = 18
+                custom string retail:expiry_date = "2027-01-31"
+                custom float retail:price = 30
+                custom int retail:safety_stock = 8
+                custom string retail:sku = "SNK-002"
+                custom int retail:stock = 14
+                custom string retail:supplier_id = "SUP-C"
+                custom float retail:tax_rate = 0.05
+                float3 xformOp:scale = (0.9, 0.9, 0.9)
+                double3 xformOp:translate = (0, 0.12, 0.05)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Xform "Slot_SNK003" (
+                customData = {
+                    string product_name = "堅果包"
+                }
+                prepend references = @../assets/product_snack.usda@
+                variants = {
+                    string Packaging = "Original_Blue"
+                }
+            )
+            {
+                custom float retail:cost = 17
+                custom string retail:expiry_date = "2027-03-15"
+                custom float retail:price = 28
+                custom int retail:safety_stock = 8
+                custom string retail:sku = "SNK-003"
+                custom int retail:stock = 8
+                custom string retail:supplier_id = "SUP-C"
+                custom float retail:tax_rate = 0.05
+                float3 xformOp:scale = (0.95, 0.95, 0.95)
+                double3 xformOp:translate = (0.4, 0.12, 0.05)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+    }
+
+    def "Aisle_02"
+    {
+        def "Shelf_C"
+        {
+            def Xform "Slot_FRS001" (
+                customData = {
+                    string product_name = "鮮奶"
+                }
+                prepend references = @../assets/product_fresh.usda@
+                variants = {
+                    string Packaging = "Original_Blue"
+                }
+            )
+            {
+                custom float retail:cost = 38
+                custom string retail:expiry_date = "2026-12-30"
+                custom float retail:price = 55
+                custom int retail:safety_stock = 5
+                custom string retail:sku = "FRS-001"
+                custom int retail:stock = 10
+                custom string retail:supplier_id = "SUP-D"
+                custom float retail:tax_rate = 0.05
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.4, 0.12, 0.05)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Xform "Slot_FRS002" (
+                customData = {
+                    string product_name = "優格"
+                }
+                prepend references = @../assets/product_fresh.usda@
+                variants = {
+                    string Packaging = "Original_Blue"
+                }
+            )
+            {
+                custom float retail:cost = 31
+                custom string retail:expiry_date = "2027-01-10"
+                custom float retail:price = 48
+                custom int retail:safety_stock = 5
+                custom string retail:sku = "FRS-002"
+                custom int retail:stock = 16
+                custom string retail:supplier_id = "SUP-D"
+                custom float retail:tax_rate = 0.05
+                float3 xformOp:scale = (0.9, 0.9, 0.9)
+                double3 xformOp:translate = (0, 0.12, 0.05)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Xform "Slot_FRS003" (
+                customData = {
+                    string product_name = "生鮮沙拉"
+                }
+                prepend references = @../assets/product_fresh.usda@
+                variants = {
+                    string Packaging = "Original_Blue"
+                }
+            )
+            {
+                custom float retail:cost = 40
+                custom string retail:expiry_date = "2027-01-05"
+                custom float retail:price = 60
+                custom int retail:safety_stock = 5
+                custom string retail:sku = "FRS-003"
+                custom int retail:stock = 7
+                custom string retail:supplier_id = "SUP-D"
+                custom float retail:tax_rate = 0.05
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.4, 0.12, 0.05)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Xform "PromoEndcap_Can_00" (
+        instanceable = true
+        prepend references = @../assets/product_drink.usda@
+    )
+    {
+        float3 xformOp:scale = (0.8, 0.8, 0.8)
+        double3 xformOp:translate = (2.55, 0.9, 0.45)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "PromoEndcap_Can_01" (
+        instanceable = true
+        prepend references = @../assets/product_drink.usda@
+    )
+    {
+        float3 xformOp:scale = (0.8, 0.8, 0.8)
+        double3 xformOp:translate = (2.79, 0.9, 0.45)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "PromoEndcap_Can_02" (
+        instanceable = true
+        prepend references = @../assets/product_drink.usda@
+    )
+    {
+        float3 xformOp:scale = (0.8, 0.8, 0.8)
+        double3 xformOp:translate = (3.03, 0.9, 0.45)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "PromoEndcap_Can_03" (
+        instanceable = true
+        prepend references = @../assets/product_drink.usda@
+    )
+    {
+        float3 xformOp:scale = (0.8, 0.8, 0.8)
+        double3 xformOp:translate = (3.2699999999999996, 0.9, 0.45)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "PromoEndcap_Can_04" (
+        instanceable = true
+        prepend references = @../assets/product_drink.usda@
+    )
+    {
+        float3 xformOp:scale = (0.8, 0.8, 0.8)
+        double3 xformOp:translate = (2.55, 0.9, 0.63)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "PromoEndcap_Can_05" (
+        instanceable = true
+        prepend references = @../assets/product_drink.usda@
+    )
+    {
+        float3 xformOp:scale = (0.8, 0.8, 0.8)
+        double3 xformOp:translate = (2.79, 0.9, 0.63)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "PromoEndcap_Can_06" (
+        instanceable = true
+        prepend references = @../assets/product_drink.usda@
+    )
+    {
+        float3 xformOp:scale = (0.8, 0.8, 0.8)
+        double3 xformOp:translate = (3.03, 0.9, 0.63)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "PromoEndcap_Can_07" (
+        instanceable = true
+        prepend references = @../assets/product_drink.usda@
+    )
+    {
+        float3 xformOp:scale = (0.8, 0.8, 0.8)
+        double3 xformOp:translate = (3.2699999999999996, 0.9, 0.63)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "PromoEndcap_Can_08" (
+        instanceable = true
+        prepend references = @../assets/product_drink.usda@
+    )
+    {
+        float3 xformOp:scale = (0.8, 0.8, 0.8)
+        double3 xformOp:translate = (2.55, 0.9, 0.81)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "PromoEndcap_Can_09" (
+        instanceable = true
+        prepend references = @../assets/product_drink.usda@
+    )
+    {
+        float3 xformOp:scale = (0.8, 0.8, 0.8)
+        double3 xformOp:translate = (2.79, 0.9, 0.81)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "PromoEndcap_Can_10" (
+        instanceable = true
+        prepend references = @../assets/product_drink.usda@
+    )
+    {
+        float3 xformOp:scale = (0.8, 0.8, 0.8)
+        double3 xformOp:translate = (3.03, 0.9, 0.81)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "PromoEndcap_Can_11" (
+        instanceable = true
+        prepend references = @../assets/product_drink.usda@
+    )
+    {
+        float3 xformOp:scale = (0.8, 0.8, 0.8)
+        double3 xformOp:translate = (3.2699999999999996, 0.9, 0.81)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+}
+

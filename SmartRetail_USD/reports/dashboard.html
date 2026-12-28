@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="zh-TW"><head><meta charset="utf-8">
+<title>X-Store 營運儀表板</title>
+<style>body{font-family:"Noto Sans TC",sans-serif;background:#0b132b;color:#e2e8f0;margin:24px}
+h1{color:#38bdf8}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.card{background:#1c2541;border-radius:12px;padding:14px}.alert{border:2px solid #e74c3c}
+img{max-width:100%;background:white;border-radius:12px;margin:12px 0}</style></head>
+<body><h1>X-Store Digital Twin 營運儀表板</h1>
+<p>架上商品 82 件｜架上總價值 $2904.20｜資料來源：POS 庫存同步（sync_inventory.py）</p>
+<div class="grid"><div class="card "><h3>BEV-001 可樂</h3><p>庫存 15｜售價 $35.00</p><p>小計 $525.00｜上架</p></div><div class="card alert"><h3>BEV-002 氣泡水</h3><p>庫存 0｜售價 $45.00</p><p>小計 $0.00｜缺貨隱藏</p></div><div class="card "><h3>BEV-003 冷泡茶</h3><p>庫存 4｜售價 $32.00</p><p>小計 $128.00｜上架</p></div><div class="card "><h3>BEV-004 周年慶金裝果汁</h3><p>庫存 11｜售價 $31.20</p><p>小計 $343.20｜上架</p></div><div class="card "><h3>SNK-001 洋芋片</h3><p>庫存 17｜售價 $20.00</p><p>小計 $340.00｜上架</p></div><div class="card "><h3>SNK-002 巧克力棒</h3><p>庫存 3｜售價 $30.00</p><p>小計 $90.00｜上架</p></div><div class="card "><h3>SNK-003 堅果包</h3><p>庫存 8｜售價 $28.00</p><p>小計 $224.00｜上架</p></div><div class="card "><h3>FRS-001 鮮奶</h3><p>庫存 6｜售價 $55.00</p><p>小計 $330.00｜上架</p></div><div class="card "><h3>FRS-002 優格</h3><p>庫存 13｜售價 $48.00</p><p>小計 $624.00｜上架</p></div><div class="card "><h3>FRS-003 生鮮沙拉</h3><p>庫存 5｜售價 $60.00</p><p>小計 $300.00｜上架</p></div></div>
+<img src="chart_inventory_value.svg" alt="各 SKU 架上價值">
+<img src="chart_hourly_stock.svg" alt="24 小時庫存變化">
+<img src="store_layout_diagram.svg" alt="門市平面配置">
+</body></html>

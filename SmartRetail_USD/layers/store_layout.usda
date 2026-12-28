@@ -1,0 +1,89 @@
+#usda 1.0
+(
+    defaultPrim = "Store"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Scope "Store"
+{
+    def Cube "Floor"
+    {
+        color3f[] primvars:displayColor = [(0.8, 0.82, 0.85)]
+        double size = 1
+        float3 xformOp:scale = (7, 0.05, 5)
+        double3 xformOp:translate = (0, -0.025, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "BackWall"
+    {
+        color3f[] primvars:displayColor = [(0.92, 0.93, 0.95)]
+        double size = 1
+        float3 xformOp:scale = (7, 3, 0.1)
+        double3 xformOp:translate = (0, 1.5, -2)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "Aisle_01" (
+        kind = "group"
+    )
+    {
+        def Cube "AisleSign"
+        {
+            color3f[] primvars:displayColor = [(0.05, 0.45, 0.65)]
+            double size = 1
+            float3 xformOp:scale = (1.6, 0.3, 0.05)
+            double3 xformOp:translate = (-0.95, 2.3, -0.8)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Xform "Shelf_A" (
+            prepend references = @../assets/shelf_unit.usda@
+        )
+        {
+            double3 xformOp:translate = (-1.7, 0, -0.8)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "Shelf_B" (
+            prepend references = @../assets/shelf_unit.usda@
+        )
+        {
+            double3 xformOp:translate = (-0.2, 0, -0.8)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "Aisle_02" (
+        kind = "group"
+    )
+    {
+        def Cube "AisleSign"
+        {
+            color3f[] primvars:displayColor = [(0.05, 0.45, 0.65)]
+            double size = 1
+            float3 xformOp:scale = (1.6, 0.3, 0.05)
+            double3 xformOp:translate = (1.6, 2.3, -0.8)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Xform "Shelf_C" (
+            prepend references = @../assets/shelf_unit.usda@
+        )
+        {
+            double3 xformOp:translate = (1.6, 0, -0.8)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Cube "PromoEndcap"
+    {
+        color3f[] primvars:displayColor = [(0.85, 0.6, 0.1)]
+        double size = 1
+        float3 xformOp:scale = (1, 0.9, 0.6)
+        double3 xformOp:translate = (2.9, 0.45, 0.6)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+}
+

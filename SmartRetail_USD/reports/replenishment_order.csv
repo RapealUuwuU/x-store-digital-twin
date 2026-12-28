@@ -1,0 +1,4 @@
+supplier_id,sku,name,stock,safety_stock,suggested_order_qty
+SUP-A,BEV-002,氣泡水,0,6,12
+SUP-B,BEV-003,冷泡茶,4,6,8
+SUP-C,SNK-002,巧克力棒,3,8,13

@@ -1,0 +1,45 @@
+#usda 1.0
+(
+    defaultPrim = "Store"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+over "Store"
+{
+    over "Aisle_01"
+    {
+        over "Shelf_A"
+        {
+            over "Slot_BEV004" (
+                customData = {
+                    string promo_note = "金裝果汁 8 折，同步切換促銷包裝"
+                }
+                variants = {
+                    string Packaging = "Promo_Gold"
+                }
+                prepend variantSets = "Packaging"
+            )
+            {
+                custom float retail:price = 31.2
+            }
+        }
+
+        over "Shelf_B"
+        {
+            over "Slot_SNK001" (
+                customData = {
+                    string promo_note = "洋芋片 8 折，同步切換促銷包裝"
+                }
+                variants = {
+                    string Packaging = "Promo_Gold"
+                }
+                prepend variantSets = "Packaging"
+            )
+            {
+                custom float retail:price = 20
+            }
+        }
+    }
+}
+

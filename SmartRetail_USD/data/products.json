@@ -1,0 +1,202 @@
+[
+  {
+    "sku": "BEV-001",
+    "name": "可樂",
+    "asset": "drink",
+    "shelf": "Shelf_A",
+    "aisle": "Aisle_01",
+    "pos": [
+      -0.4,
+      0.12,
+      0.05
+    ],
+    "scale": 1.0,
+    "price": 35.0,
+    "cost": 22.0,
+    "stock": 18,
+    "safety_stock": 6,
+    "expiry_date": "2027-06-30",
+    "supplier_id": "SUP-A",
+    "packaging": "Original_Blue"
+  },
+  {
+    "sku": "BEV-002",
+    "name": "氣泡水",
+    "asset": "drink",
+    "shelf": "Shelf_A",
+    "aisle": "Aisle_01",
+    "pos": [
+      0.0,
+      0.12,
+      0.05
+    ],
+    "scale": 1.0,
+    "price": 45.0,
+    "cost": 28.0,
+    "stock": 12,
+    "safety_stock": 6,
+    "expiry_date": "2027-05-31",
+    "supplier_id": "SUP-A",
+    "packaging": "Original_Blue"
+  },
+  {
+    "sku": "BEV-003",
+    "name": "冷泡茶",
+    "asset": "drink",
+    "shelf": "Shelf_A",
+    "aisle": "Aisle_01",
+    "pos": [
+      0.4,
+      0.12,
+      0.05
+    ],
+    "scale": 0.95,
+    "price": 32.0,
+    "cost": 19.0,
+    "stock": 9,
+    "safety_stock": 6,
+    "expiry_date": "2027-03-31",
+    "supplier_id": "SUP-B",
+    "packaging": "Original_Blue"
+  },
+  {
+    "sku": "BEV-004",
+    "name": "周年慶金裝果汁",
+    "asset": "drink",
+    "shelf": "Shelf_A",
+    "aisle": "Aisle_01",
+    "pos": [
+      -0.2,
+      0.52,
+      0.05
+    ],
+    "scale": 1.05,
+    "price": 39.0,
+    "cost": 24.0,
+    "stock": 15,
+    "safety_stock": 6,
+    "expiry_date": "2027-04-30",
+    "supplier_id": "SUP-B",
+    "packaging": "Original_Blue"
+  },
+  {
+    "sku": "SNK-001",
+    "name": "洋芋片",
+    "asset": "snack",
+    "shelf": "Shelf_B",
+    "aisle": "Aisle_01",
+    "pos": [
+      -0.4,
+      0.12,
+      0.05
+    ],
+    "scale": 1.0,
+    "price": 25.0,
+    "cost": 15.0,
+    "stock": 20,
+    "safety_stock": 8,
+    "expiry_date": "2027-02-28",
+    "supplier_id": "SUP-C",
+    "packaging": "Original_Blue"
+  },
+  {
+    "sku": "SNK-002",
+    "name": "巧克力棒",
+    "asset": "snack",
+    "shelf": "Shelf_B",
+    "aisle": "Aisle_01",
+    "pos": [
+      0.0,
+      0.12,
+      0.05
+    ],
+    "scale": 0.9,
+    "price": 30.0,
+    "cost": 18.0,
+    "stock": 14,
+    "safety_stock": 8,
+    "expiry_date": "2027-01-31",
+    "supplier_id": "SUP-C",
+    "packaging": "Original_Blue"
+  },
+  {
+    "sku": "SNK-003",
+    "name": "堅果包",
+    "asset": "snack",
+    "shelf": "Shelf_B",
+    "aisle": "Aisle_01",
+    "pos": [
+      0.4,
+      0.12,
+      0.05
+    ],
+    "scale": 0.95,
+    "price": 28.0,
+    "cost": 17.0,
+    "stock": 8,
+    "safety_stock": 8,
+    "expiry_date": "2027-03-15",
+    "supplier_id": "SUP-C",
+    "packaging": "Original_Blue"
+  },
+  {
+    "sku": "FRS-001",
+    "name": "鮮奶",
+    "asset": "fresh",
+    "shelf": "Shelf_C",
+    "aisle": "Aisle_02",
+    "pos": [
+      -0.4,
+      0.12,
+      0.05
+    ],
+    "scale": 1.0,
+    "price": 55.0,
+    "cost": 38.0,
+    "stock": 10,
+    "safety_stock": 5,
+    "expiry_date": "2026-12-30",
+    "supplier_id": "SUP-D",
+    "packaging": "Original_Blue"
+  },
+  {
+    "sku": "FRS-002",
+    "name": "優格",
+    "asset": "fresh",
+    "shelf": "Shelf_C",
+    "aisle": "Aisle_02",
+    "pos": [
+      0.0,
+      0.12,
+      0.05
+    ],
+    "scale": 0.9,
+    "price": 48.0,
+    "cost": 31.0,
+    "stock": 16,
+    "safety_stock": 5,
+    "expiry_date": "2027-01-10",
+    "supplier_id": "SUP-D",
+    "packaging": "Original_Blue"
+  },
+  {
+    "sku": "FRS-003",
+    "name": "生鮮沙拉",
+    "asset": "fresh",
+    "shelf": "Shelf_C",
+    "aisle": "Aisle_02",
+    "pos": [
+      0.4,
+      0.12,
+      0.05
+    ],
+    "scale": 1.0,
+    "price": 60.0,
+    "cost": 40.0,
+    "stock": 7,
+    "safety_stock": 5,
+    "expiry_date": "2027-01-05",
+    "supplier_id": "SUP-D",
+    "packaging": "Original_Blue"
+  }
+]

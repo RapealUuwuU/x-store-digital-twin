@@ -1,0 +1,169 @@
+{
+  "total": 27,
+  "passed": 27,
+  "failed": 0,
+  "checks": [
+    {
+      "category": "schema",
+      "target": "BEV-001",
+      "status": "PASS",
+      "detail": "sku=BEV-001 price=35.0 cost=22.0"
+    },
+    {
+      "category": "margin",
+      "target": "BEV-001",
+      "status": "PASS",
+      "detail": "售價 35.0 vs 成本 22.0"
+    },
+    {
+      "category": "spatial",
+      "target": "BEV-001",
+      "status": "PASS",
+      "detail": "bbox min=(-2.18,0.18,-0.89) max=(-2.02,0.35,-0.61)"
+    },
+    {
+      "category": "schema",
+      "target": "BEV-003",
+      "status": "PASS",
+      "detail": "sku=BEV-003 price=32.0 cost=19.0"
+    },
+    {
+      "category": "margin",
+      "target": "BEV-003",
+      "status": "PASS",
+      "detail": "售價 32.0 vs 成本 19.0"
+    },
+    {
+      "category": "spatial",
+      "target": "BEV-003",
+      "status": "PASS",
+      "detail": "bbox min=(-1.37,0.17,-0.86) max=(-1.23,0.30,-0.64)"
+    },
+    {
+      "category": "schema",
+      "target": "BEV-004",
+      "status": "PASS",
+      "detail": "sku=BEV-004 price=31.200000762939453 cost=24.0"
+    },
+    {
+      "category": "margin",
+      "target": "BEV-004",
+      "status": "PASS",
+      "detail": "售價 31.200000762939453 vs 成本 24.0"
+    },
+    {
+      "category": "spatial",
+      "target": "BEV-004",
+      "status": "PASS",
+      "detail": "bbox min=(-1.99,0.58,-0.89) max=(-1.81,0.75,-0.61)"
+    },
+    {
+      "category": "schema",
+      "target": "SNK-001",
+      "status": "PASS",
+      "detail": "sku=SNK-001 price=20.0 cost=15.0"
+    },
+    {
+      "category": "margin",
+      "target": "SNK-001",
+      "status": "PASS",
+      "detail": "售價 20.0 vs 成本 15.0"
+    },
+    {
+      "category": "spatial",
+      "target": "SNK-001",
+      "status": "PASS",
+      "detail": "bbox min=(-0.69,0.12,-0.79) max=(-0.51,0.39,-0.71)"
+    },
+    {
+      "category": "schema",
+      "target": "SNK-002",
+      "status": "PASS",
+      "detail": "sku=SNK-002 price=30.0 cost=18.0"
+    },
+    {
+      "category": "margin",
+      "target": "SNK-002",
+      "status": "PASS",
+      "detail": "售價 30.0 vs 成本 18.0"
+    },
+    {
+      "category": "spatial",
+      "target": "SNK-002",
+      "status": "PASS",
+      "detail": "bbox min=(-0.27,0.12,-0.78) max=(-0.13,0.30,-0.72)"
+    },
+    {
+      "category": "schema",
+      "target": "SNK-003",
+      "status": "PASS",
+      "detail": "sku=SNK-003 price=28.0 cost=17.0"
+    },
+    {
+      "category": "margin",
+      "target": "SNK-003",
+      "status": "PASS",
+      "detail": "售價 28.0 vs 成本 17.0"
+    },
+    {
+      "category": "spatial",
+      "target": "SNK-003",
+      "status": "PASS",
+      "detail": "bbox min=(0.11,0.12,-0.79) max=(0.29,0.37,-0.71)"
+    },
+    {
+      "category": "schema",
+      "target": "FRS-001",
+      "status": "PASS",
+      "detail": "sku=FRS-001 price=55.0 cost=38.0"
+    },
+    {
+      "category": "margin",
+      "target": "FRS-001",
+      "status": "PASS",
+      "detail": "售價 55.0 vs 成本 38.0"
+    },
+    {
+      "category": "spatial",
+      "target": "FRS-001",
+      "status": "PASS",
+      "detail": "bbox min=(1.11,0.12,-0.82) max=(1.29,0.27,-0.68)"
+    },
+    {
+      "category": "schema",
+      "target": "FRS-002",
+      "status": "PASS",
+      "detail": "sku=FRS-002 price=48.0 cost=31.0"
+    },
+    {
+      "category": "margin",
+      "target": "FRS-002",
+      "status": "PASS",
+      "detail": "售價 48.0 vs 成本 31.0"
+    },
+    {
+      "category": "spatial",
+      "target": "FRS-002",
+      "status": "PASS",
+      "detail": "bbox min=(1.51,0.12,-0.82) max=(1.69,0.27,-0.68)"
+    },
+    {
+      "category": "schema",
+      "target": "FRS-003",
+      "status": "PASS",
+      "detail": "sku=FRS-003 price=60.0 cost=40.0"
+    },
+    {
+      "category": "margin",
+      "target": "FRS-003",
+      "status": "PASS",
+      "detail": "售價 60.0 vs 成本 40.0"
+    },
+    {
+      "category": "spatial",
+      "target": "FRS-003",
+      "status": "PASS",
+      "detail": "bbox min=(1.90,0.12,-0.82) max=(2.10,0.28,-0.68)"
+    }
+  ]
+}

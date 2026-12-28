@@ -1,0 +1,142 @@
+#usda 1.0
+(
+    defaultPrim = "ShelfUnit"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "ShelfUnit" (
+    "標準貨架 1.2m x 0.45m x 1.6m，原點在地板中心"
+    kind = "assembly"
+    variants = {
+        string Season_Layout = "Normal_Day"
+    }
+    prepend variantSets = "Season_Layout"
+)
+{
+    def Cube "Post_0"
+    {
+        color3f[] primvars:displayColor = [(0.25, 0.27, 0.3)]
+        double size = 1
+        float3 xformOp:scale = (0.04, 1.6, 0.04)
+        double3 xformOp:translate = (-0.58, 0.8, -0.2)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Post_1"
+    {
+        color3f[] primvars:displayColor = [(0.25, 0.27, 0.3)]
+        double size = 1
+        float3 xformOp:scale = (0.04, 1.6, 0.04)
+        double3 xformOp:translate = (0.58, 0.8, -0.2)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Post_2"
+    {
+        color3f[] primvars:displayColor = [(0.25, 0.27, 0.3)]
+        double size = 1
+        float3 xformOp:scale = (0.04, 1.6, 0.04)
+        double3 xformOp:translate = (-0.58, 0.8, 0.2)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Post_3"
+    {
+        color3f[] primvars:displayColor = [(0.25, 0.27, 0.3)]
+        double size = 1
+        float3 xformOp:scale = (0.04, 1.6, 0.04)
+        double3 xformOp:translate = (0.58, 0.8, 0.2)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Board_0"
+    {
+        color3f[] primvars:displayColor = [(0.45, 0.48, 0.52)]
+        double size = 1
+        float3 xformOp:scale = (1.2, 0.04, 0.45)
+        double3 xformOp:translate = (0, 0.1, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Board_1"
+    {
+        color3f[] primvars:displayColor = [(0.45, 0.48, 0.52)]
+        double size = 1
+        float3 xformOp:scale = (1.2, 0.04, 0.45)
+        double3 xformOp:translate = (0, 0.5, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Board_2"
+    {
+        color3f[] primvars:displayColor = [(0.45, 0.48, 0.52)]
+        double size = 1
+        float3 xformOp:scale = (1.2, 0.04, 0.45)
+        double3 xformOp:translate = (0, 0.9, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Board_3"
+    {
+        color3f[] primvars:displayColor = [(0.45, 0.48, 0.52)]
+        double size = 1
+        float3 xformOp:scale = (1.2, 0.04, 0.45)
+        double3 xformOp:translate = (0, 1.3, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "BackPanel"
+    {
+        color3f[] primvars:displayColor = [(0.35, 0.38, 0.42)]
+        double size = 1
+        float3 xformOp:scale = (1.2, 1.6, 0.03)
+        double3 xformOp:translate = (0, 0.8, -0.21)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Sign"
+    {
+        color3f[] primvars:displayColor = [(0.1, 0.35, 0.75)]
+        double size = 1
+        float3 xformOp:scale = (1.2, 0.22, 0.04)
+        double3 xformOp:translate = (0, 1.72, 0.1)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "PromoBanner"
+    {
+        color3f[] primvars:displayColor = [(0.95, 0.75, 0.1)]
+        double size = 1
+        float3 xformOp:scale = (1, 0.3, 0.02)
+        double3 xformOp:translate = (0, 1.05, 0.26)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    variantSet "Season_Layout" = {
+        "Holiday_Sale" {
+            over "Sign"
+            {
+                color3f[] primvars:displayColor = [(0.85, 0.15, 0.15)]
+            }
+
+            over "PromoBanner"
+            {
+                token visibility = "inherited"
+            }
+
+        }
+        "Normal_Day" {
+            over "Sign"
+            {
+                color3f[] primvars:displayColor = [(0.1, 0.35, 0.75)]
+            }
+
+            over "PromoBanner"
+            {
+                token visibility = "invisible"
+            }
+
+        }
+    }
+}
+

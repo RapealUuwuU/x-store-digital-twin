@@ -1,0 +1,55 @@
+#usda 1.0
+(
+    defaultPrim = "DrinkAsset"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "DrinkAsset" (
+    "飲料罐資產 - 資產組建立"
+    customData = {
+        string department = "資產組"
+        string supplier = "見 retail:supplier_id"
+    }
+    prepend inherits = </_RetailProductBase>
+    kind = "component"
+    variants = {
+        string Packaging = "Original_Blue"
+    }
+    prepend variantSets = "Packaging"
+)
+{
+    custom float retail:cost = 0
+    custom string retail:expiry_date = "2027-12-31"
+    custom float retail:price = 0
+    custom int retail:safety_stock = 0
+    custom string retail:sku = "BEV-000"
+    custom int retail:stock = 0
+    custom string retail:supplier_id = "SUP-UNKNOWN"
+    custom float retail:tax_rate = 0.05
+
+    def Cylinder "Body"
+    {
+        double height = 0.3
+        double radius = 0.09
+        double3 xformOp:translate = (0, 0.15, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    variantSet "Packaging" = {
+        "Original_Blue" {
+            over "Body"
+            {
+                color3f[] primvars:displayColor = [(0.1, 0.4, 0.9)]
+            }
+
+        }
+        "Promo_Gold" {
+            over "Body"
+            {
+                color3f[] primvars:displayColor = [(0.95, 0.75, 0.1)]
+            }
+
+        }
+    }
+}
+

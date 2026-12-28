@@ -1,0 +1,70 @@
+#usda 1.0
+(
+    defaultPrim = "Store"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+over "Store"
+{
+    over "Aisle_01"
+    {
+        over "Shelf_A"
+        {
+            over "Slot_BEV001"
+            {
+            }
+
+            over "Slot_BEV002" (
+                active = false
+            )
+            {
+            }
+
+            over "Slot_BEV003"
+            {
+                custom rel material:binding = </Materials/Mat_Alert_LowStock>
+            }
+
+            over "Slot_BEV004"
+            {
+            }
+        }
+
+        over "Shelf_B"
+        {
+            over "Slot_SNK001"
+            {
+            }
+
+            over "Slot_SNK002"
+            {
+                custom rel material:binding = </Materials/Mat_Alert_LowStock>
+            }
+
+            over "Slot_SNK003"
+            {
+            }
+        }
+    }
+
+    over "Aisle_02"
+    {
+        over "Shelf_C"
+        {
+            over "Slot_FRS001"
+            {
+                custom rel material:binding = </Materials/Mat_Alert_Expiring>
+            }
+
+            over "Slot_FRS002"
+            {
+            }
+
+            over "Slot_FRS003"
+            {
+            }
+        }
+    }
+}
+

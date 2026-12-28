@@ -1,0 +1,65 @@
+X-Store 屬性來源稽核（Lineage Audit）
+追蹤 retail:price 的 LIVRPS 屬性堆疊：最上層 = 最終生效來源
+========================================================================
+
+BEV-001 可樂：最終售價 $35.00
+  - merchandising.usda：$35.00
+  - _base_schemas.usda：$0.00
+  - product_drink.usda：$0.00
+  → 生效來源：merchandising.usda（陳列圖層原價生效）
+
+BEV-002 氣泡水：最終售價 $45.00
+  - merchandising.usda：$45.00
+  - _base_schemas.usda：$0.00
+  - product_drink.usda：$0.00
+  → 生效來源：merchandising.usda（陳列圖層原價生效）
+
+BEV-003 冷泡茶：最終售價 $32.00
+  - merchandising.usda：$32.00
+  - _base_schemas.usda：$0.00
+  - product_drink.usda：$0.00
+  → 生效來源：merchandising.usda（陳列圖層原價生效）
+
+BEV-004 周年慶金裝果汁：最終售價 $31.20
+  - marketing_promo.usda：$31.20
+  - merchandising.usda：$39.00
+  - _base_schemas.usda：$0.00
+  - product_drink.usda：$0.00
+  → 生效來源：marketing_promo.usda（行銷圖層促銷覆寫生效）
+
+SNK-001 洋芋片：最終售價 $20.00
+  - marketing_promo.usda：$20.00
+  - merchandising.usda：$25.00
+  - _base_schemas.usda：$0.00
+  - product_snack.usda：$0.00
+  → 生效來源：marketing_promo.usda（行銷圖層促銷覆寫生效）
+
+SNK-002 巧克力棒：最終售價 $30.00
+  - merchandising.usda：$30.00
+  - _base_schemas.usda：$0.00
+  - product_snack.usda：$0.00
+  → 生效來源：merchandising.usda（陳列圖層原價生效）
+
+SNK-003 堅果包：最終售價 $28.00
+  - merchandising.usda：$28.00
+  - _base_schemas.usda：$0.00
+  - product_snack.usda：$0.00
+  → 生效來源：merchandising.usda（陳列圖層原價生效）
+
+FRS-001 鮮奶：最終售價 $55.00
+  - merchandising.usda：$55.00
+  - _base_schemas.usda：$0.00
+  - product_fresh.usda：$0.00
+  → 生效來源：merchandising.usda（陳列圖層原價生效）
+
+FRS-002 優格：最終售價 $48.00
+  - merchandising.usda：$48.00
+  - _base_schemas.usda：$0.00
+  - product_fresh.usda：$0.00
+  → 生效來源：merchandising.usda（陳列圖層原價生效）
+
+FRS-003 生鮮沙拉：最終售價 $60.00
+  - merchandising.usda：$60.00
+  - _base_schemas.usda：$0.00
+  - product_fresh.usda：$0.00
+  → 生效來源：merchandising.usda（陳列圖層原價生效）
