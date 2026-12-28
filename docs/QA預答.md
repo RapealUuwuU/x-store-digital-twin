@@ -2,7 +2,7 @@
 
 **Q1：為什麼拆這麼多圖層，不塞一個檔案？**
 多部門平行協作時，單一檔案會互相覆蓋。拆圖層後每部門只寫自己的檔案，
-合成順序由 LIVRPS 決定，衝突可預測、可稽核。
+同一層級內由 subLayers 上下順序決定誰贏；LIVRPS 決定的是不同組合方式的強弱，衝突可預測、可稽核。
 
 **Q2：over 和直接改原檔有什麼本質差別？**
 over 只記錄「在某路徑覆寫某屬性」，不複製幾何、不改底層。
@@ -10,7 +10,7 @@ over 只記錄「在某路徑覆寫某屬性」，不複製幾何、不改底層
 我們 Demo 現場就證明給您看。
 
 **Q3：LIVRPS 順序是什麼？我們的圖層誰最強？**
-Local > Inherits > VariantSets > References > Payloads > Specializes。
+Local > Inherits > VariantSets > References > Payloads > Specializes。注意：ops_alerts 比 marketing_promo 強是 subLayers 上下順序決定的，不是 LIVRPS；LIVRPS 管的是不同組合方式之間誰贏。
 圖層堆疊中 ops_alerts 最強（系統警示必須壓過一切），
 往下依序 marketing_promo、sim_timeseries、merchandising、store_layout，
 共用規範 class 最弱。
@@ -38,7 +38,7 @@ ops_alerts 以 over 加 material:binding 指向材質庫的語意材質
 
 **Q9：驗證器抓什麼？真的抓得到錯誤嗎？**
 三類：Schema 完整性、負毛利（促銷價低於成本）、空間越界（BBoxCache）。
-目前 27/27 PASS；把 promo_rules 折扣改到低於成本再跑同步，
+目前 自訂 27 項檢查全數通過；把 promo_rules 折扣改到低於成本再跑同步，
 驗證器就會 FAIL，可以現場示範。
 
 **Q10：這是即時系統嗎？能直接商用嗎？**

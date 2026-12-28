@@ -164,7 +164,8 @@ def slot_path(p):
 
 def build_store_layout():
     stage = new_stage(LAYERS / "store_layout.usda", "Store")
-    UsdGeom.Scope.Define(stage, "/Store")
+    store_prim = UsdGeom.Scope.Define(stage, "/Store")
+    Usd.ModelAPI(store_prim.GetPrim()).SetKind(Kind.Tokens.group)
     cube(stage, "/Store/Floor", (7.0, 0.05, 5.0), (0, -0.025, 0), (0.55, 0.58, 0.62))
     cube(stage, "/Store/BackWall", (7.0, 3.0, 0.1), (0, 1.5, -2.0), (0.92, 0.93, 0.95))
     for aisle, x in [("Aisle_01", -0.95), ("Aisle_02", 1.6)]:
@@ -184,7 +185,8 @@ def build_store_layout():
 
 def build_merchandising(products):
     stage = new_stage(LAYERS / "merchandising.usda", "Store")
-    UsdGeom.Scope.Define(stage, "/Store")
+    store_prim = UsdGeom.Scope.Define(stage, "/Store")
+    Usd.ModelAPI(store_prim.GetPrim()).SetKind(Kind.Tokens.group)
     for p in products:
         # 父節點只用 over：若在此 def，會以空 xformOpOrder 蓋掉 store_layout 的貨架座標
         for parent in [f"/Store/{p['aisle']}", f"/Store/{p['aisle']}/{p['shelf']}"]:
@@ -233,7 +235,8 @@ def ensure_empty_layer(name):
     path = LAYERS / name
     if not path.exists():
         stage = new_stage(path, "Store")
-        UsdGeom.Scope.Define(stage, "/Store")
+        store_prim = UsdGeom.Scope.Define(stage, "/Store")
+    Usd.ModelAPI(store_prim.GetPrim()).SetKind(Kind.Tokens.group)
         stage.GetRootLayer().Save()
 
 

@@ -40,9 +40,6 @@ def Scope "Store"
 
         def Xform "Shelf_A" (
             prepend references = @../assets/shelf_unit.usda@
-            variants = {
-                string Season_Layout = "Normal_Day"
-            }
         )
         {
             double3 xformOp:translate = (-1.7, 0, -0.8)
@@ -51,9 +48,6 @@ def Scope "Store"
 
         def Xform "Shelf_B" (
             prepend references = @../assets/shelf_unit.usda@
-            variants = {
-                string Season_Layout = "Normal_Day"
-            }
         )
         {
             double3 xformOp:translate = (-0.2, 0, -0.8)
@@ -76,9 +70,6 @@ def Scope "Store"
 
         def Xform "Shelf_C" (
             prepend references = @../assets/shelf_unit.usda@
-            variants = {
-                string Season_Layout = "Normal_Day"
-            }
         )
         {
             double3 xformOp:translate = (1.6, 0, -0.8)

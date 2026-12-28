@@ -2,7 +2,7 @@
 
 元宇宙與虛擬電商期末分組專案。基礎版規格完整實作，並加入進階亮點：
 24 小時 TimeSamples 營運回放、UsdShade 低庫存／即期警示材質、
-合規驗證器（Validator）與屬性來源稽核（Lineage Audit）。
+自訂合規檢查器（Validator）與屬性來源稽核（Lineage Audit）。
 
 核心精神：**資料治理與跨部門非破壞性協作**，而非單一 3D 檔案。
 空間設計、商品陳列、行銷企劃、營運系統各自擁有獨立圖層，
@@ -15,7 +15,7 @@ pip install -r requirements.txt
 cd SmartRetail_USD
 python scripts/build_starter_scene.py   # 建立資產庫與部門圖層
 python scripts/sync_inventory.py        # 同步 POS 庫存、產生警示圖層與報表
-python scripts/validate_stage.py        # 合規驗證（Schema／空間／毛利）
+python scripts/validate_stage.py        # 自訂合規檢查（Schema／空間／毛利）
 python scripts/audit_lineage.py         # 價格來源稽核
 python scripts/make_charts.py           # 圖表與營運儀表板
 python scripts/switch_season.py Holiday_Sale  # Demo：切換節慶陳列變體
@@ -43,11 +43,11 @@ screenshots/    Demo 截圖放這裡（組員補）
 ## 目前成果（實測）
 
 - 10 個 SKU、3 座貨架、2 條走道、促銷端架（Native Instancing 12 罐）
-- POS 同步後：架上 82 件、總價值 $2,904.20；BEV-002 缺貨自動隱藏，
+- CSV 模擬 POS 匯入後：架上 82 件、總價值 $2,904.20；BEV-002 缺貨自動隱藏，
   BEV-003／SNK-002 低庫存紅色警示，FRS-001 即期黃色警示
 - 行銷圖層以 `over` 將 BEV-004、SNK-001 打 8 折並切換金裝包裝；
   關閉該圖層後價格與包裝無損恢復（已實測）
-- 合規驗證 27/27 PASS（Schema、毛利、空間邊界）
+- 自訂合規檢查 自訂 27 項檢查全數通過（Schema、毛利、空間邊界）
 
 ## 文件
 
